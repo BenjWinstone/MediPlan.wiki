@@ -25,8 +25,8 @@ Desarrollar una aplicación capaz de monitorear y mantener al tanto de medicacio
 Salud
 
 ## Integrantes
-Moreno Lopez Kenia Nicole
-Atondo Valdes Silvia Isabel
-De Jesús Contreras Natalia
-Chan Villanueva Jesús Karim
-Zúñiga Romo Gabriel
+* Moreno Lopez Kenia Nicole
+* Atondo Valdes Silvia Isabel
+* De Jesús Contreras Natalia
+* Chan Villanueva Jesús Karim
+* Zúñiga Romo Gabriel
